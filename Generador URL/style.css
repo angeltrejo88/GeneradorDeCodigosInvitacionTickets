@@ -1,0 +1,142 @@
+:root {
+    --rosa-deep: #e8829f;
+    --rosa-light: #f4b8cc;
+    --dorado: #c9a84c;
+    --dorado-dark: #a68b3d;
+    --blanco: #ffffff;
+    --gris: #555555;
+    --bg: #faf8f5;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    color: var(--gris);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 700px;
+}
+
+header { text-align: center; margin-bottom: 30px; }
+header h1 { color: var(--rosa-deep); margin-bottom: 5px; }
+
+.form-card {
+    background: var(--blanco);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.input-group { margin-bottom: 15px; }
+
+/* AJUSTE: Ahora soporta 3 o 4 columnas de forma equilibrada */
+.input-row { 
+    display: flex; 
+    gap: 15px; 
+    flex-wrap: wrap; /* Permite que bajen si la pantalla es muy pequeña */
+} 
+
+.input-row .input-group { 
+    flex: 1; 
+    min-width: 120px; /* Evita que los inputs se vuelvan demasiado delgados */
+}
+
+label { display: block; font-weight: 600; margin-bottom: 5px; font-size: 0.9rem; }
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.readonly-input {
+    background-color: #f9f9f9;
+    font-weight: bold;
+    color: var(--dorado-dark);
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: var(--rosa-deep);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover { background-color: #d16d8a; }
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--rosa-light);
+    padding-bottom: 10px;
+}
+
+.btn-export {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.links-grid { display: flex; flex-direction: column; gap: 12px; }
+
+.link-item {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid var(--dorado);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link-info { flex: 1; overflow: hidden; margin-right: 10px; }
+.link-info strong { display: block; color: #333; font-size: 1rem; }
+.folio-tag { color: var(--dorado-dark); font-size: 0.8rem; font-weight: bold; }
+
+.link-url {
+    font-size: 0.75rem;
+    color: var(--rosa-deep);
+    text-decoration: none;
+    display: block;
+    margin-top: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.actions { display: flex; gap: 5px; }
+.btn-copy, .btn-delete {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.75rem;
+}
+
+.btn-copy { background-color: var(--rosa-light); color: var(--rosa-deep); }
+.btn-delete { background-color: #fee; color: #e44; }
+
+.empty-msg { text-align: center; color: #aaa; font-style: italic; }

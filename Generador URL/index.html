@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador Pro - XV Años</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <header>
+            <h1>Panel de Control de Invitaciones</h1>
+            <p>Gestión inteligente de folios y exportación de lista</p>
+        </header>
+
+        <section class="form-card">
+            <div class="input-group">
+                <label for="nombre">Nombre del Invitado</label>
+                <input type="text" id="nombre" placeholder="Ej: Familia Nuñez">
+            </div>
+            
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="pases">Número de Pases</label>
+                    <input type="number" id="pases" placeholder="Ej: 4" min="1">
+                </div>
+                <div class="input-group">
+    <label for="mesa-input">Número de Mesa</label>
+    <input type="number" id="mesa-input" placeholder="Ej: 15" min="1">
+</div>
+                <div class="input-group">
+                    <label for="folio">Folio Actual (Auto)</label>
+                    <input type="text" id="folio" readonly class="readonly-input">
+                </div>
+            </div>
+
+            <button onclick="generarLink()" class="btn-primary">Generar y Guardar</button>
+        </section>
+
+        <section class="history-section">
+            <div class="section-header">
+                <h2>Lista de Invitados</h2>
+                <button onclick="exportarExcel()" class="btn-export">Descargar Excel (.csv)</button>
+            </div>
+            <div id="links-lista" class="links-grid">
+                <p class="empty-msg">No hay registros guardados.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
